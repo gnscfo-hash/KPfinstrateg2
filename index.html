@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>КП: Стратегические финансы для руководителей | Наталия Гуринович</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #f4f7fc;
+            color: #1a2c3e;
+            line-height: 1.5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0b2b3f 0%, #1a4a6f 100%);
+            color: white;
+            padding: 48px 40px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .hero .tag {
+            background: rgba(255,255,255,0.2);
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            margin-bottom: 24px;
+        }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 48px;
+        }
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #0b2b3f;
+            border-left: 6px solid #f0a500;
+            padding-left: 20px;
+            margin-bottom: 24px;
+        }
+        .two-columns {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .col {
+            flex: 1;
+            min-width: 260px;
+            background: #f9fafc;
+            border-radius: 24px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+        .col h3 {
+            font-size: 1.4rem;
+            margin-bottom: 16px;
+            color: #1a4a6f;
+        }
+        .col ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .col li {
+            margin-bottom: 14px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        .col li i {
+            color: #f0a500;
+            font-size: 1.2rem;
+            margin-top: 2px;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+            margin-top: 20px;
+        }
+        .card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 24px;
+            padding: 24px;
+            transition: all 0.2s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+        }
+        .card:hover {
+            border-color: #f0a500;
+            box-shadow: 0 12px 24px -12px rgba(0,0,0,0.1);
+        }
+        .card h4 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: #0b2b3f;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .card h4 i {
+            color: #f0a500;
+            font-size: 1.6rem;
+        }
+        .badge {
+            background: #eef2ff;
+            color: #1a4a6f;
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+        .bonus-box {
+            background: linear-gradient(120deg, #fff8e7, #fff);
+            border: 1px solid #ffe0a3;
+            border-radius: 28px;
+            padding: 28px;
+            margin: 32px 0;
+        }
+        .bonus-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+            list-style: none;
+        }
+        .bonus-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1rem;
+        }
+        .bonus-list li i {
+            color: #f0a500;
+            font-size: 1.3rem;
+            width: 28px;
+        }
+        .price-block {
+            background: #0b2b3f;
+            color: white;
+            border-radius: 28px;
+            padding: 28px 32px;
+            text-align: center;
+            margin: 32px 0;
+        }
+        .price {
+            font-size: 3rem;
+            font-weight: 800;
+            margin: 12px 0;
+        }
+        .price small {
+            font-size: 1rem;
+            font-weight: normal;
+        }
+        .btn {
+            display: inline-block;
+            background: #f0a500;
+            color: #1a2c3e;
+            font-weight: 700;
+            padding: 14px 32px;
+            border-radius: 48px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: 0.2s;
+            margin: 8px 8px 0 0;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #f0a500;
+            color: #f0a500;
+        }
+        .btn-outline:hover {
+            background: #f0a500;
+            color: #1a2c3e;
+        }
+        .btn:hover {
+            background: #e09600;
+            transform: translateY(-2px);
+        }
+        .footer {
+            background: #f0f4f8;
+            padding: 32px 40px;
+            text-align: center;
+            border-top: 1px solid #e2e8f0;
+        }
+        .quote {
+            font-style: italic;
+            border-left: 4px solid #f0a500;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #2c4b66;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .content { padding: 24px; }
+            .section-title { font-size: 1.5rem; }
+        }
+        hr {
+            margin: 32px 0;
+            border: none;
+            height: 1px;
+            background: #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="tag">🎓 Офлайн-курс для собственников и топ-менеджеров</div>
+        <h1>Стратегические финансы<br>для руководителей</h1>
+        <p>Как навести порядок в финансах, оргструктуре и управлении <br>без роли «финансиста-любителя»</p>
+        <p style="margin-top: 24px;"><i class="fas fa-chalkboard-teacher"></i> Наталия Гуринович | 25+ лет CFO и консалтинг</p>
+    </div>
+    
+    <div class="content">
+        <!-- Блок: 10% проблем -->
+        <div class="section">
+            <div class="section-title">Вы увидели только 10% проблем. Остальное — глубже</div>
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">На вебинаре «Оргструктура – чёрная дыра растущего бизнеса» мы разобрали 7 типовых ошибок. Вы узнали своих «человеков-пауков», «свадебных генералов» и «оползней». И подумали: <strong>«Что делать системно? Самому рисовать финмодель, KPI, бюджетирование?»</strong></p>
+            <p style="font-size: 1.1rem;">Ответ: <strong>нет, не самим.</strong> Ваша задача — управлять бизнесом, а не превращаться в финансового аналитика. Поэтому я подготовила для руководителей <strong>готовую дорожную карту</strong> с разбором вашего бизнеса, практическими инструментами и алгоритмами, которые вы передадите своим финансистам или внедрите с моей помощью.</p>
+        </div>
+
+        <!-- Таблица сравнения: было / не было -->
+        <div class="section">
+            <div class="section-title">Вебинар дал диагноз. Курс даёт рецепт</div>
+            <div class="two-columns">
+                <div class="col">
+                    <h3><i class="fas fa-chalkboard"></i> Было на вебинаре</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> 7 ошибок в оргструктуре</li>
+                        <li><i class="fas fa-check-circle"></i> Тест на ловушку основателя</li>
+                        <li><i class="fas fa-check-circle"></i> Цветовая визуализация (зелёные/голубые/красные блоки)</li>
+                        <li><i class="fas fa-check-circle"></i> Кейс производства бетона (5 минут)</li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h3><i class="fas fa-gem"></i> Чего НЕ было (и будет на курсе)</h3>
+                    <ul>
+                        <li><i class="fas fa-arrow-right"></i> Как перестроить структуру под ВАШУ стратегию</li>
+                        <li><i class="fas fa-arrow-right"></i> Что делать с результатами теста — пошаговый план</li>
+                        <li><i class="fas fa-arrow-right"></i> Как превратить это в ЦФО и привязать KPI и бюджеты</li>
+                        <li><i class="fas fa-arrow-right"></i> Разбор ВАШЕГО кейса — на курсе выделим время под ваши задачи</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Что получите на курсе (6 блоков) -->
+        <div class="section">
+            <div class="section-title">Что вы получите на курсе «Стратегические финансы для руководителей»</div>
+            <p style="margin-bottom: 20px;"><strong>4 очных дня + доступ к записям 5 лет.</strong> Никакой скучной теории — только дорожные карты, шаблоны и разбор вашего бизнеса.</p>
+            <div class="grid-3">
+                <div class="card"><h4><i class="fas fa-users"></i> Финансовая функция</h4><div class="badge">Блок 1</div><p>Главбух vs финдиректор: когда нанимать, как мотивировать, что требовать. Чек-лист, чтобы не платить за воздух.</p></div>
+                <div class="card"><h4><i class="fas fa-chart-line"></i> Управленческий учёт</h4><div class="badge">Блок 2</div><p>Готовые шаблоны P&L, баланса, ОДДС. Как быстро настроить учёт на 1С «малой кровью».</p></div>
+                <div class="card"><h4><i class="fas fa-scissors"></i> Контроллинг & кост-киллинг</h4><div class="badge">Блок 3</div><p>Пошаговый алгоритм сокращения издержек без потери качества. Примеры экономии из реальных проектов.</p></div>
+                <div class="card"><h4><i class="fas fa-chart-simple"></i> Бюджетирование без боли</h4><div class="badge">Блок 4</div><p>Почему традиционный бюджет проваливается. Гибкий бюджет (Beyond Budgeting). Финансовая модель для сценариев «что, если».</p></div>
+                <div class="card"><h4><i class="fas fa-sitemap"></i> Оргструктура, KPI, мотивация</h4><div class="badge">Блок 5</div><p>Алгоритм перестройки структуры без разрухи. Система KPI для всех функциональных руководителей. Практикум «Стратегическая сессия».</p></div>
+                <div class="card"><h4><i class="fas fa-coins"></i> Управление деньгами</h4><div class="badge">Блок 6</div><p>Управление дебиторкой, нормирование запасов, привлечение финансирования, хеджирование валютных рисков. Без кассовых разрывов.</p></div>
+            </div>
+        </div>
+
+        <!-- Почему это не "сделай сам" -->
+        <div class="section">
+            <div class="section-title">Почему это не «сделай сам», а «получи готовое решение»</div>
+            <div class="two-columns">
+                <div class="col">
+                    <ul>
+                        <li><i class="fas fa-check-circle" style="color:#f0a500"></i> <strong>Понять</strong>, где именно утекают деньги</li>
+                        <li><i class="fas fa-check-circle" style="color:#f0a500"></i> <strong>Получить пошаговый план</strong>, как это остановить</li>
+                        <li><i class="fas fa-check-circle" style="color:#f0a500"></i> <strong>Передать исполнение</strong> нанятым финансистам или команде</li>
+                        <li><i class="fas fa-check-circle" style="color:#f0a500"></i> <strong>Иметь контрольные точки</strong> — чтобы убедиться, что всё движется в нужную сторону</li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <p><i class="fas fa-folder-open"></i> <strong>Вы уходите с файлами:</strong><br>
+                    ✅ Финансовая модель (рабочий шаблон)<br>
+                    ✅ Матрица распределения ЦФО<br>
+                    ✅ Шаблоны KPI для коммерции, логистики, производства<br>
+                    ✅ Чек-лист внедрения бюджетирования<br>
+                    ✅ Дорожная карта оптимизации оргструктуры</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Пакет EXTRA (бонусы) -->
+        <div class="bonus-box">
+            <h3 style="font-size: 1.8rem; margin-bottom: 12px;"><i class="fas fa-gift"></i> Пакет EXTRA — только для участников курса</h3>
+            <p style="margin-bottom: 24px;">Стоимость бонусов — более <strong>1200 BYN</strong> → вы получаете бесплатно</p>
+            <ul class="bonus-list">
+                <li><i class="fas fa-star"></i> 2 мини-курса для нефинансистов (стоимость 400 BYN) — в подарок</li>
+                <li><i class="fas fa-star"></i> 6 месяцев доступа к Клубу CFO (365 BYN) — бесплатно</li>
+                <li><i class="fas fa-star"></i> Бесплатный подбор финансиста или профтестирование (одна опция)</li>
+                <li><i class="fas fa-star"></i> 2 индивидуальные консультации Zoom в рамках курса</li>
+                <li><i class="fas fa-star"></i> Участие в «Финансовом иммерсивном театре» 22 апреля (разрешение конфликтов)</li>
+                <li><i class="fas fa-star"></i> «Мировое кафе» с 20+ финансовыми директорами 25 июня 2026</li>
+            </ul>
+        </div>
+
+        <!-- Формат и цена -->
+        <div class="price-block">
+            <p><i class="fas fa-calendar-alt"></i> <strong>4 очных дня</strong> | 16, 29 апреля, 21, 28 мая 2026 | 09:00–18:00</p>
+            <p><i class="fas fa-utensils"></i> Обеды, кофе-паузы | Гостиница «Юбилейная»</p>
+            <p><i class="fas fa-video"></i> Доступ к видеозаписям 5 лет | Закрытый Telegram-чат | Сертификат</p>
+            <div class="price">2 950 BYN <small>без НДС</small></div>
+            <p style="margin-top: 8px;">При двух участниках от одной компании — <strong>скидка 10%</strong></p>
+            <div style="margin-top: 24px;">
+                <!-- ИСПРАВЛЕНА ССЫЛКА НА РЕГИСТРАЦИЮ -->
+                <a href="https://kurs.finstrateg.by/product/strategicheskie-finansy-kurs-oplata/" class="btn" style="background:#f0a500; color:#1a2c3e;">📝 Зарегистрироваться</a>
+                <a href="#call" class="btn btn-outline">💬 Созвониться 15 минут</a>
+            </div>
+        </div>
+
+        <!-- Три причины -->
+        <div class="section">
+            <div class="section-title">Три причины сказать «да» прямо сейчас</div>
+            <div class="grid-3">
+                <div class="card"><h4><i class="fas fa-hand-holding-usd"></i> Вы уже потеряли больше</h4><p>Каждый месяц хаоса в оргструктуре, неконтролируемые затраты, кассовые разрывы — это десятки тысяч у.е. Курс окупится на первой же оптимизации ФОТ или запасов.</p></div>
+                <div class="card"><h4><i class="fas fa-user-check"></i> Не лекции, а консультация под ваш бизнес</h4><p>Я работаю «до последнего клиента» — на курсе разбираем ваши схемы, ваши проблемы. Присылайте оргструктуру, отчёты — получите конкретные рекомендации.</p></div>
+                <div class="card"><h4><i class="fas fa-hourglass-end"></i> Последний поток в таком формате</h4><p>Не гарантирую повтор в 2027 году. Сейчас набираю экспериментальную группу (10 человек) — максимум внимания каждому.</p></div>
+            </div>
+        </div>
+
+        <!-- Что делать дальше -->
+        <div class="section" id="call">
+            <div class="section-title">Что делать дальше?</div>
+            <p style="font-size: 1.1rem; margin-bottom: 16px;">Если вы пока думаете или откладываете — нормально. Но пока вы думаете:</p>
+            <ul style="margin-bottom: 24px; list-style: none;">
+                <li><i class="fas fa-times-circle" style="color:#c0392b;"></i> сотрудники продолжают спорить, кто виноват в косяках</li>
+                <li><i class="fas fa-times-circle" style="color:#c0392b;"></i> деньги уходят в серые зоны, кассовые разрывы становятся нормой</li>
+                <li><i class="fas fa-times-circle" style="color:#c0392b;"></i> вы не понимаете реальную прибыль бизнеса</li>
+                <li><i class="fas fa-times-circle" style="color:#c0392b;"></i> вы снова тушите пожары вместо роста</li>
+            </ul>
+            <p><strong>Давайте просто созвонимся на 15 минут.</strong> Я послушаю вашу ситуацию и скажу: какие блоки курса нужны в первую очередь, можно ли решить проблему быстрее (одной консультацией), и если курс нужен — забронируем место.</p>
+            <div style="margin-top: 24px;">
+                <!-- Ссылка на Telegram (можно указать ваш username) -->
+                <a href="https://t.me/CFOby" class="btn" style="background:#0b2b3f; color:white;"><i class="fab fa-telegram"></i> Написать в Telegram: @CFOby</a>
+                <p style="margin-top: 12px; font-size: 0.9rem;">Или по номеру +375 29 675 80 40 (Telegram/WhatsApp)</p>
+            </div>
+        </div>
+
+        <!-- Подробная программа -->
+        <div class="quote">
+            <i class="fas fa-download"></i> Скачать подробную программу курса (8 страниц) — <a href="https://t.me/CFOby/1652" target="_blank" style="color:#f0a500; font-weight:600;">по ссылке</a>
+        </div>
+
+        <hr>
+
+        <div class="footer">
+            <p><strong>Наталия Гуринович</strong><br>Руководитель клуба финансовых директоров, CFO с 25+ лет опыта, консультант</p>
+            <p style="margin-top: 12px;">«Я не продаю волшебные таблетки. Я даю дорожную карту, которая работает в реальном бизнесе, а не в учебнике».</p>
+            <p style="margin-top: 20px; font-size: 0.85rem;">© 2026 · Офлайн-курс «Стратегические финансы для руководителей»</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>
